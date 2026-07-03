@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.46035fd4.css",
+    "main.js": "/static/js/main.e3772745.js",
+    "static/media/guild-banner.png": "/static/media/guild-banner.bb3571fd455586c4b88c.png",
+    "index.html": "/index.html",
+    "main.46035fd4.css.map": "/static/css/main.46035fd4.css.map",
+    "main.e3772745.js.map": "/static/js/main.e3772745.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.46035fd4.css",
+    "static/js/main.e3772745.js"
+  ]
+}

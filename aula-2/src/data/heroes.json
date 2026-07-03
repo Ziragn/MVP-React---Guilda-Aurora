@@ -1,0 +1,99 @@
+{
+  "heroes": [
+    {
+      "id": 1,
+      "name": "Aric Punho de Ferro",
+      "class": "Guerreiro",
+      "role": "Linha de frente",
+      "level": 8,
+      "origin": "Fortaleza de Valdren",
+      "shortDescription": "Defensor resistente que protege a equipe e segura inimigos perigosos.",
+      "description": "Aric lidera a linha de frente com escudo pesado, disciplina e golpes de impacto. Ele e ideal para missoes em que a equipe precisa sobreviver a batalhas longas.",
+      "skills": ["Provocar", "Muralha de Escudos", "Golpe Atordoante"],
+      "stats": {
+        "attack": 78,
+        "defense": 94,
+        "magic": 18,
+        "speed": 42
+      },
+      "color": "#b44332",
+      "symbol": "⚔"
+    },
+    {
+      "id": 2,
+      "name": "Lyra Chama Azul",
+      "class": "Maga",
+      "role": "Dano arcano",
+      "level": 7,
+      "origin": "Torre de Aster",
+      "shortDescription": "Especialista em magia elemental, controle de area e ataques explosivos.",
+      "description": "Lyra transforma energia arcana em chamas azuis, barreiras e rajadas precisas. Sua forca esta em resolver encontros dificeis antes que os inimigos se aproximem.",
+      "skills": ["Bola de Fogo Azul", "Barreira Arcana", "Raio Congelante"],
+      "stats": {
+        "attack": 48,
+        "defense": 38,
+        "magic": 96,
+        "speed": 57
+      },
+      "color": "#3166b8",
+      "symbol": "✦"
+    },
+    {
+      "id": 3,
+      "name": "Nym Vale-Sombra",
+      "class": "Arqueira",
+      "role": "Precisao e exploracao",
+      "level": 6,
+      "origin": "Bosques de Miral",
+      "shortDescription": "Exploradora agil que encontra rotas seguras e elimina alvos a distancia.",
+      "description": "Nym conhece trilhas escondidas, armadilhas antigas e pontos fracos de monstros. Ela ajuda a guilda a chegar primeiro, atacar melhor e escapar quando necessario.",
+      "skills": ["Tiro Preciso", "Passo Silencioso", "Flecha Marcadora"],
+      "stats": {
+        "attack": 72,
+        "defense": 46,
+        "magic": 28,
+        "speed": 91
+      },
+      "color": "#2f7d58",
+      "symbol": "➳"
+    },
+    {
+      "id": 4,
+      "name": "Seren Luz Serena",
+      "class": "Cleriga",
+      "role": "Suporte e cura",
+      "level": 7,
+      "origin": "Templo de Elion",
+      "shortDescription": "Curandeira que remove efeitos negativos e mantem o grupo em combate.",
+      "description": "Seren combina fe, preparo e leitura de batalha para proteger aliados. Ela e a escolha certa quando a missao exige resistencia e recuperacao constante.",
+      "skills": ["Cura Maior", "Luz Protetora", "Purificar"],
+      "stats": {
+        "attack": 34,
+        "defense": 66,
+        "magic": 88,
+        "speed": 49
+      },
+      "color": "#c79a2b",
+      "symbol": "✚"
+    },
+    {
+      "id": 5,
+      "name": "Kael Lamina Noturna",
+      "class": "Ladino",
+      "role": "Furtividade",
+      "level": 5,
+      "origin": "Becos de Namar",
+      "shortDescription": "Infiltrador veloz para missoes de risco, armadilhas e golpes criticos.",
+      "description": "Kael prefere vencer antes que a luta comece: observa, desarma, se move entre sombras e ataca pontos vulneraveis com precisao.",
+      "skills": ["Ataque Furtivo", "Desarmar Armadilha", "Evasao"],
+      "stats": {
+        "attack": 81,
+        "defense": 39,
+        "magic": 22,
+        "speed": 95
+      },
+      "color": "#5c4a72",
+      "symbol": "◈"
+    }
+  ]
+}
